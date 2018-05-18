@@ -9,3 +9,5 @@
 2. diseño del proyecto
     1. diseño de la base de datos.
     2. diseño de intefaces para la aplicacion de escritorio.
+
+[introduccion](https://github.com/Daniela1313/demo_proyecto-/wiki/1.introduccion)
